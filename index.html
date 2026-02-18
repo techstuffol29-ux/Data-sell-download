@@ -1,0 +1,20 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecting...</title>
+  <script>
+    var url = "https://your-paymentpage.vercel.app/";
+
+    if (/Android/i.test(navigator.userAgent)) {
+      window.location.href = "intent://" + url.replace("https://", "") + "#Intent;scheme=https;package=com.android.chrome;end;";
+    } else {
+      window.location.href = url;
+    }
+  </script>
+</head>
+<body>
+  Redirecting to secure payment page...
+</body>
+</html>
